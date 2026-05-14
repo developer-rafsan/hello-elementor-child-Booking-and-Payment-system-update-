@@ -65,6 +65,9 @@ This system allows administrators to generate custom WooCommerce payment links f
 2.  **JetBooking Sync**: Ensure Crocoblock JetBooking is active. If your JetBooking IDs differ from your Post IDs, store the JetBooking ID in the `_jet_booking_id` meta field.
 3.  **Status Colors**: Modify `helper/status-color-config.php` to change status labels or colors.
 
+
+![booking system](productimage.png)
+
 ---
 
 **Developed with ❤️ for Sarah Ela**
